@@ -26,6 +26,18 @@
       "checkedOn": "2026-12-28"
     },
     {
+      "name": "claude-api",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
       "name": "frontend-design",
       "type": "skill",
       "publisher": "Anthropic",
@@ -43,6 +55,30 @@
     },
     {
       "name": "mcp-builder",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "slack-gif-creator",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "theme-factory",
       "type": "skill",
       "publisher": "Anthropic",
       "sources": [
@@ -78,6 +114,607 @@
       "checkedOn": "2026-12-28"
     },
     {
+      "name": "eas-app-stores",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eas-hosting",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eas-observe",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eas-simulator",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eas-update",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eas-update-insights",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eas-workflows",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-animation",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-app-clip",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-brownfield",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-data-fetching",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-design-system",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-dev-client",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-dom",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-examples",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-module",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-native-ui",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-overview",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-project-structure",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-router",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-ui",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-upgrade",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo-web-to-native",
+      "type": "skill",
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "github:expo/skills",
+          "evidence": "https://docs.expo.dev/skills/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "hf-cli",
+      "type": "skill",
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "github:huggingface/skills",
+          "evidence": "https://huggingface.co/docs/hub/agents-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "huggingface-datasets",
+      "type": "skill",
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "github:huggingface/skills",
+          "evidence": "https://huggingface.co/docs/hub/agents-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "huggingface-papers",
+      "type": "skill",
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "github:huggingface/skills",
+          "evidence": "https://huggingface.co/docs/hub/agents-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "huggingface-trackio",
+      "type": "skill",
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "github:huggingface/skills",
+          "evidence": "https://huggingface.co/docs/hub/agents-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "huggingface-vision-trainer",
+      "type": "skill",
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "github:huggingface/skills",
+          "evidence": "https://huggingface.co/docs/hub/agents-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "transformers-js",
+      "type": "skill",
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "github:huggingface/skills",
+          "evidence": "https://huggingface.co/docs/hub/agents-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-best-practices",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:vercel-labs/json-render",
+          "evidence": "https://vercel.com/docs/agent-resources/skills",
+          "publisher": "Vercel"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-captions",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-create",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-docs",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-elements",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-interactivity",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-license",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-maps",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-markup",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-multimedia",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-render",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-saas",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-studio",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-upgrade",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "supabase",
+      "type": "skill",
+      "publisher": "Supabase",
+      "sources": [
+        {
+          "id": "github:supabase/agent-skills",
+          "evidence": "https://supabase.com/docs/guides/getting-started/ai-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "type": "skill",
+      "publisher": "Supabase",
+      "sources": [
+        {
+          "id": "github:supabase/agent-skills",
+          "evidence": "https://supabase.com/docs/guides/getting-started/ai-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
       "name": "agent-browser",
       "type": "skill",
       "publisher": "Vercel",
@@ -90,12 +727,132 @@
       "checkedOn": "2026-12-28"
     },
     {
+      "name": "ai-elements",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/ai-elements",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "ai-sdk",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/ai",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "cra-to-next-migration",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/migration-skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "deploy-to-vercel",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/agent-skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
       "name": "find-skills",
       "type": "skill",
       "publisher": "Vercel",
       "sources": [
         {
           "id": "github:vercel-labs/skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "next-cache-components-adoption",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/next.js",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "next-cache-components-optimizer",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/next.js",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "next-dev-loop",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/next.js",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "streamdown",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/streamdown",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "turborepo",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/turborepo",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "vercel-cli",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel/vercel",
           "evidence": "https://vercel.com/docs/agent-resources/skills"
         }
       ],
@@ -150,46 +907,381 @@
       "checkedOn": "2026-12-28"
     },
     {
-      "name": "remotion-best-practices",
-      "type": "skill",
-      "publisher": "Remotion",
+      "name": "apify",
+      "type": "mcp",
+      "aliases": [
+        "apify-mcp",
+        "actors-mcp-server",
+        "apify-mcp-server"
+      ],
+      "publisher": "Apify",
       "sources": [
         {
-          "id": "github:remotion-dev/skills",
-          "evidence": "https://www.remotion.dev/docs/ai/skills"
+          "id": "npm:@apify/actors-mcp-server",
+          "evidence": "https://docs.apify.com/platform/integrations/mcp"
         },
         {
-          "id": "github:remotion-dev/remotion",
-          "evidence": "https://www.remotion.dev/docs/ai/skills"
-        },
-        {
-          "id": "github:vercel-labs/json-render",
-          "evidence": "https://vercel.com/docs/agent-resources/skills",
-          "publisher": "Vercel"
+          "id": "host:mcp.apify.com",
+          "evidence": "https://docs.apify.com/platform/integrations/mcp"
         }
       ],
       "checkedOn": "2026-12-28"
     },
     {
-      "name": "supabase",
-      "type": "skill",
-      "publisher": "Supabase",
+      "name": "asana",
+      "type": "mcp",
+      "aliases": [
+        "asana-mcp"
+      ],
+      "publisher": "Asana",
       "sources": [
         {
-          "id": "github:supabase/agent-skills",
-          "evidence": "https://supabase.com/docs/guides/getting-started/ai-skills"
+          "id": "host:mcp.asana.com",
+          "evidence": "https://developers.asana.com/docs/using-asanas-mcp-server"
         }
       ],
       "checkedOn": "2026-12-28"
     },
     {
-      "name": "supabase-postgres-best-practices",
-      "type": "skill",
-      "publisher": "Supabase",
+      "name": "atlassian",
+      "type": "mcp",
+      "aliases": [
+        "atlassian-rovo"
+      ],
+      "publisher": "Atlassian",
       "sources": [
         {
-          "id": "github:supabase/agent-skills",
-          "evidence": "https://supabase.com/docs/guides/getting-started/ai-skills"
+          "id": "host:mcp.atlassian.com",
+          "evidence": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "brave-search",
+      "type": "mcp",
+      "aliases": [
+        "brave-search-mcp-server",
+        "server-brave-search"
+      ],
+      "publisher": "Brave",
+      "sources": [
+        {
+          "id": "npm:@brave/brave-search-mcp-server",
+          "evidence": "https://github.com/brave/brave-search-mcp-server"
+        },
+        {
+          "id": "npm:@modelcontextprotocol/server-brave-search",
+          "evidence": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search",
+          "publisher": "Model Context Protocol (archived)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "cloudflare",
+      "type": "mcp",
+      "aliases": [
+        "cloudflare-mcp",
+        "cloudflare-docs"
+      ],
+      "publisher": "Cloudflare",
+      "sources": [
+        {
+          "id": "host:mcp.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        },
+        {
+          "id": "host:docs.mcp.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        },
+        {
+          "id": "host:containers.mcp.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        },
+        {
+          "id": "host:browser.mcp.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        },
+        {
+          "id": "host:dex.mcp.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        },
+        {
+          "id": "host:casb.mcp.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        },
+        {
+          "id": "host:agents.cloudflare.com",
+          "evidence": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "elevenlabs",
+      "type": "mcp",
+      "aliases": [
+        "elevenlabs-mcp"
+      ],
+      "publisher": "ElevenLabs",
+      "sources": [
+        {
+          "id": "pypi:elevenlabs-mcp",
+          "evidence": "https://github.com/elevenlabs/elevenlabs-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "eslint",
+      "type": "mcp",
+      "aliases": [
+        "eslint-mcp"
+      ],
+      "publisher": "ESLint",
+      "sources": [
+        {
+          "id": "npm:@eslint/mcp",
+          "evidence": "https://eslint.org/docs/latest/use/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "exa",
+      "type": "mcp",
+      "aliases": [
+        "exa-mcp",
+        "exa-mcp-server"
+      ],
+      "publisher": "Exa",
+      "sources": [
+        {
+          "id": "npm:exa-mcp-server",
+          "evidence": "https://exa.ai/docs/reference/exa-mcp"
+        },
+        {
+          "id": "host:mcp.exa.ai",
+          "evidence": "https://exa.ai/docs/reference/exa-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "expo",
+      "type": "mcp",
+      "aliases": [
+        "expo-mcp"
+      ],
+      "publisher": "Expo",
+      "sources": [
+        {
+          "id": "host:mcp.expo.dev",
+          "evidence": "https://docs.expo.dev/eas/ai/mcp/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "figma",
+      "type": "mcp",
+      "aliases": [
+        "figma-mcp",
+        "figma-mcp-server"
+      ],
+      "publisher": "Figma",
+      "sources": [
+        {
+          "id": "host:mcp.figma.com",
+          "evidence": "https://developers.figma.com/docs/figma-mcp-server/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "github",
+      "type": "mcp",
+      "aliases": [
+        "github-mcp",
+        "github-mcp-server"
+      ],
+      "publisher": "GitHub",
+      "sources": [
+        {
+          "id": "host:api.githubcopilot.com",
+          "evidence": "https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp/set-up-the-github-mcp-server"
+        },
+        {
+          "id": "npm:@modelcontextprotocol/server-github",
+          "evidence": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github",
+          "publisher": "Model Context Protocol (archived)"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "chrome-devtools",
+      "type": "mcp",
+      "aliases": [
+        "chrome-devtools-mcp"
+      ],
+      "publisher": "Google Chrome",
+      "sources": [
+        {
+          "id": "npm:chrome-devtools-mcp",
+          "evidence": "https://developer.chrome.com/blog/chrome-devtools-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "heroku",
+      "type": "mcp",
+      "aliases": [
+        "heroku-mcp",
+        "heroku-mcp-server"
+      ],
+      "publisher": "Heroku",
+      "sources": [
+        {
+          "id": "npm:@heroku/mcp-server",
+          "evidence": "https://devcenter.heroku.com/articles/heroku-mcp-server"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "huggingface",
+      "type": "mcp",
+      "aliases": [
+        "hugging-face",
+        "hf-mcp-server"
+      ],
+      "publisher": "Hugging Face",
+      "sources": [
+        {
+          "id": "host:huggingface.co",
+          "evidence": "https://huggingface.co/docs/hub/agents-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "linear",
+      "type": "mcp",
+      "aliases": [
+        "linear-mcp",
+        "linear-mcp-server"
+      ],
+      "publisher": "Linear",
+      "sources": [
+        {
+          "id": "host:mcp.linear.app",
+          "evidence": "https://linear.app/docs/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mapbox",
+      "type": "mcp",
+      "aliases": [
+        "mapbox-mcp",
+        "mapbox-mcp-server"
+      ],
+      "publisher": "Mapbox",
+      "sources": [
+        {
+          "id": "npm:@mapbox/mcp-server",
+          "evidence": "https://docs.mapbox.com/api/guides/mcp-server/"
+        },
+        {
+          "id": "host:mcp.mapbox.com",
+          "evidence": "https://docs.mapbox.com/api/guides/mcp-server/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "azure",
+      "type": "mcp",
+      "aliases": [
+        "azure-mcp",
+        "azure-mcp-server"
+      ],
+      "publisher": "Microsoft",
+      "sources": [
+        {
+          "id": "npm:@azure/mcp",
+          "evidence": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "microsoft-learn",
+      "type": "mcp",
+      "aliases": [
+        "microsoft-docs",
+        "microsoft-docs-mcp"
+      ],
+      "publisher": "Microsoft",
+      "sources": [
+        {
+          "id": "host:learn.microsoft.com",
+          "evidence": "https://learn.microsoft.com/en-us/training/support/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "playwright",
+      "type": "mcp",
+      "aliases": [
+        "playwright-mcp"
+      ],
+      "publisher": "Microsoft",
+      "sources": [
+        {
+          "id": "npm:@playwright/mcp",
+          "evidence": "https://playwright.dev/docs/getting-started-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mcp-server-fetch",
+      "type": "mcp",
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "pypi:mcp-server-fetch",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mcp-server-git",
+      "type": "mcp",
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "pypi:mcp-server-git",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mcp-server-time",
+      "type": "mcp",
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "pypi:mcp-server-time",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
         }
       ],
       "checkedOn": "2026-12-28"
@@ -240,59 +1332,61 @@
       "checkedOn": "2026-12-28"
     },
     {
-      "name": "mcp-server-fetch",
-      "type": "mcp",
-      "publisher": "Model Context Protocol",
-      "sources": [
-        {
-          "id": "pypi:mcp-server-fetch",
-          "evidence": "https://github.com/modelcontextprotocol/servers"
-        }
-      ],
-      "checkedOn": "2026-12-28"
-    },
-    {
-      "name": "mcp-server-git",
-      "type": "mcp",
-      "publisher": "Model Context Protocol",
-      "sources": [
-        {
-          "id": "pypi:mcp-server-git",
-          "evidence": "https://github.com/modelcontextprotocol/servers"
-        }
-      ],
-      "checkedOn": "2026-12-28"
-    },
-    {
-      "name": "chrome-devtools",
+      "name": "mongodb",
       "type": "mcp",
       "aliases": [
-        "chrome-devtools-mcp"
+        "mongodb-mcp",
+        "mongodb-mcp-server"
       ],
-      "publisher": "Google Chrome",
+      "publisher": "MongoDB",
       "sources": [
         {
-          "id": "npm:chrome-devtools-mcp",
-          "evidence": "https://developer.chrome.com/blog/chrome-devtools-mcp"
+          "id": "npm:mongodb-mcp-server",
+          "evidence": "https://www.mongodb.com/docs/mcp-server/get-started/"
         }
       ],
       "checkedOn": "2026-12-28"
     },
     {
-      "name": "context7",
+      "name": "neon",
       "type": "mcp",
       "aliases": [
-        "context7-mcp"
+        "neon-mcp",
+        "mcp-server-neon"
       ],
-      "publisher": "Upstash",
+      "publisher": "Neon",
       "sources": [
         {
-          "id": "host:mcp.context7.com",
-          "evidence": "https://context7.com/docs/installation"
+          "id": "host:mcp.neon.tech",
+          "evidence": "https://neon.com/docs/ai/neon-mcp-server"
         },
         {
-          "id": "npm:@upstash/context7-mcp",
-          "evidence": "https://github.com/upstash/context7"
+          "id": "npm:@neondatabase/mcp-server-neon",
+          "evidence": "https://neon.com/docs/ai/neon-mcp-server"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "netlify",
+      "type": "mcp",
+      "aliases": [
+        "netlify-mcp",
+        "netlify-mcp-server"
+      ],
+      "publisher": "Netlify",
+      "sources": [
+        {
+          "id": "host:mcp.netlify.com",
+          "evidence": "https://docs.netlify.com/welcome/build-with-ai/netlify-mcp-server/"
+        },
+        {
+          "id": "npm:@netlify/mcp",
+          "evidence": "https://docs.netlify.com/welcome/build-with-ai/netlify-mcp-server/"
+        },
+        {
+          "id": "host:netlify-mcp.netlify.app",
+          "evidence": "https://docs.netlify.com/welcome/build-with-ai/netlify-mcp-server/"
         }
       ],
       "checkedOn": "2026-12-28"
@@ -318,16 +1412,106 @@
       "checkedOn": "2026-12-28"
     },
     {
-      "name": "playwright",
+      "name": "perplexity",
       "type": "mcp",
       "aliases": [
-        "playwright-mcp"
+        "perplexity-mcp"
       ],
-      "publisher": "Microsoft",
+      "publisher": "Perplexity",
       "sources": [
         {
-          "id": "npm:@playwright/mcp",
-          "evidence": "https://playwright.dev/docs/getting-started-mcp"
+          "id": "npm:@perplexity-ai/mcp-server",
+          "evidence": "https://docs.perplexity.ai/guides/mcp-server"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "postman",
+      "type": "mcp",
+      "aliases": [
+        "postman-mcp",
+        "postman-mcp-server"
+      ],
+      "publisher": "Postman",
+      "sources": [
+        {
+          "id": "npm:@postman/postman-mcp-server",
+          "evidence": "https://learning.postman.com/docs/developer/postman-api/postman-mcp-server/overview/"
+        },
+        {
+          "id": "host:mcp.postman.com",
+          "evidence": "https://learning.postman.com/docs/reference/postman-api/postman-mcp-server/postman-mcp-remote-server"
+        },
+        {
+          "id": "host:mcp.eu.postman.com",
+          "evidence": "https://learning.postman.com/docs/developer/postman-api/postman-mcp-server/overview/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "pulumi",
+      "type": "mcp",
+      "aliases": [
+        "pulumi-mcp"
+      ],
+      "publisher": "Pulumi",
+      "sources": [
+        {
+          "id": "host:mcp.ai.pulumi.com",
+          "evidence": "https://www.pulumi.com/docs/ai/guides/set-up-mcp-server/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "sanity",
+      "type": "mcp",
+      "aliases": [
+        "sanity-mcp",
+        "sanity-mcp-server"
+      ],
+      "publisher": "Sanity",
+      "sources": [
+        {
+          "id": "host:mcp.sanity.io",
+          "evidence": "https://www.sanity.io/docs/compute-and-ai/mcp-server"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "sentry",
+      "type": "mcp",
+      "aliases": [
+        "sentry-mcp",
+        "sentry-mcp-server"
+      ],
+      "publisher": "Sentry",
+      "sources": [
+        {
+          "id": "host:mcp.sentry.dev",
+          "evidence": "https://mcp.sentry.dev/"
+        },
+        {
+          "id": "npm:@sentry/mcp-server",
+          "evidence": "https://mcp.sentry.dev/"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "shopify-dev",
+      "type": "mcp",
+      "aliases": [
+        "shopify-dev-mcp"
+      ],
+      "publisher": "Shopify",
+      "sources": [
+        {
+          "id": "npm:@shopify/dev-mcp",
+          "evidence": "https://shopify.dev/docs/apps/build/devmcp"
         }
       ],
       "checkedOn": "2026-12-28"
@@ -348,6 +1532,118 @@
         {
           "id": "npm:@supabase/mcp-server-supabase",
           "evidence": "https://github.com/supabase/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "svelte",
+      "type": "mcp",
+      "aliases": [
+        "svelte-mcp"
+      ],
+      "publisher": "Svelte",
+      "sources": [
+        {
+          "id": "npm:@sveltejs/mcp",
+          "evidence": "https://svelte.dev/docs/ai/local-setup"
+        },
+        {
+          "id": "host:mcp.svelte.dev",
+          "evidence": "https://svelte.dev/docs/ai/remote-setup"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "tavily",
+      "type": "mcp",
+      "aliases": [
+        "tavily-mcp",
+        "tavily-mcp-server"
+      ],
+      "publisher": "Tavily",
+      "sources": [
+        {
+          "id": "npm:tavily-mcp",
+          "evidence": "https://docs.tavily.com/documentation/mcp"
+        },
+        {
+          "id": "host:mcp.tavily.com",
+          "evidence": "https://docs.tavily.com/documentation/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "context7",
+      "type": "mcp",
+      "aliases": [
+        "context7-mcp"
+      ],
+      "publisher": "Upstash",
+      "sources": [
+        {
+          "id": "host:mcp.context7.com",
+          "evidence": "https://context7.com/docs/installation"
+        },
+        {
+          "id": "npm:@upstash/context7-mcp",
+          "evidence": "https://github.com/upstash/context7"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "next-devtools",
+      "type": "mcp",
+      "aliases": [
+        "next-devtools-mcp"
+      ],
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "npm:next-devtools-mcp",
+          "evidence": "https://nextjs.org/docs/app/guides/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "vercel",
+      "type": "mcp",
+      "aliases": [
+        "vercel-mcp"
+      ],
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "host:mcp.vercel.com",
+          "evidence": "https://vercel.com/docs/agent-resources/vercel-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "webflow",
+      "type": "mcp",
+      "aliases": [
+        "webflow-mcp",
+        "webflow-mcp-server"
+      ],
+      "publisher": "Webflow",
+      "sources": [
+        {
+          "id": "host:mcp.webflow.com",
+          "evidence": "https://developers.webflow.com/mcp/v1.0.0/reference/getting-started"
+        },
+        {
+          "id": "npm:webflow-mcp-server",
+          "evidence": "https://developers.webflow.com/data/docs/ai-tools.md"
+        },
+        {
+          "id": "host:mcp.eu.webflow.com",
+          "evidence": "https://developers.webflow.com/mcp/reference/getting-started"
         }
       ],
       "checkedOn": "2026-12-28"

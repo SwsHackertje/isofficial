@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 (2026-12-28)
+
+- The list grows from 25 to 112 skills and MCP servers.
+- `npm run check-evidence -- --show` prints the text around each source, so a reviewer can read it.
+
 ## 0.1.0 (2026-12-28)
 
 First version.
