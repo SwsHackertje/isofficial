@@ -19,3 +19,15 @@ test('dead pages and pages that moved to another site are reported', async () =>
   assert.match((await checkEvidence(list('github:a/b'), page('a/b', { url: 'https://evil.example/' })))[0], /evil\.example/);
   assert.match((await checkEvidence(list('github:a/b'), async () => { throw new Error('offline'); }))[0], /offline/);
 });
+test('pages are read a few at a time and each page once', async () => {
+  let open = 0, most = 0; const seen = [];
+  const get = async (url) => {
+    seen.push(url); most = Math.max(most, ++open);
+    await new Promise((r) => setTimeout(r, 5)); open--;
+    return { ok: true, url, text: async () => 'a/b' };
+  };
+  const entries = Array.from({ length: 40 }, (_, i) => ({ name: `n${i}`, sources: [{ id: 'github:a/b', evidence: `https://a.com/${i % 30}` }] }));
+  assert.deepEqual(await checkEvidence({ entries }, get), []);
+  assert.equal(seen.length, 30);
+  assert.ok(most > 1 && most <= 8, `${most} at once`);
+});
