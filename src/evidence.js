@@ -10,6 +10,11 @@ export async function checkEvidence(list, get = fetch, show = () => {}) {
     })());
     return pages.get(url);
   };
+  // A long list has hundreds of pages: read a few at once, and still report in list order.
+  const urls = [...new Set(list.entries.flatMap((e) => e.sources.map((s) => s.evidence)))];
+  await Promise.all(Array.from({ length: 8 }, async () => {
+    for (let url; (url = urls.shift());) await load(url).catch(() => {});
+  }));
   const problems = [];
   const done = new Set();
   for (const e of list.entries) {

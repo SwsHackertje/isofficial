@@ -1,6 +1,15 @@
 const ids = (entry) => entry.sources.map((s) => s.id);
 const bare = (source) => /^(?:npm:(?:@[^/]+\/)?|pypi:)(.+)$/.exec(source ?? '')?.[1];
-const owner = (source) => /^github:([^/]+)\//.exec(source ?? '')?.[1];
+
+/** The part of a source that only its maker can publish under, or undefined. */
+function home(source) {
+  const [, org] = /^(github:[^/]+)\//.exec(source) ?? /^(npm:@[^/]+)\//.exec(source) ?? [];
+  // mcp.eu.notion.com, mcp-eu.notion.com and docs.mcp.notion.com belong with mcp.notion.com.
+  // Other subdomains do not count: some makers let customers publish there.
+  const [, domain] = /^host:(?:mcp(?:-[a-z0-9]+)?|mcp\.[a-z0-9-]+|[a-z0-9-]+\.mcp)\.([a-z0-9-]+\.[a-z]{2,})$/.exec(source) ?? [];
+  // "com.au" is not a maker.
+  return org ?? (domain && !/^(com?|net|org|gov|edu|ac)\./.test(domain) ? `host:${domain}` : undefined);
+}
 
 /** Who is behind this source, according to the list? */
 function makerOf(source, entries) {
@@ -8,8 +17,11 @@ function makerOf(source, entries) {
   const known = entries.flatMap((e) => e.sources.map((s) => ({ id: s.id, publisher: s.publisher ?? e.publisher })));
   const exact = known.find((s) => s.id === source);
   if (exact) return exact.publisher;
-  // Only the maker can put a repository in its own GitHub organization.
-  return owner(source) && known.find((s) => owner(s.id) === owner(source))?.publisher;
+  const at = home(source);
+  // docs.mcp.example.com alone proves nothing: a hosting company gives every customer such a name.
+  const own = known.filter((s) => at && home(s.id) === at && !/^host:(?!mcp[.-])/.test(s.id));
+  const makers = new Set(own.map((s) => s.publisher));
+  return makers.size === 1 ? [...makers][0] : undefined;
 }
 
 /** OK: from a maker in the list. CHECK: a known name from someone else. UNKNOWN: we cannot say. */
