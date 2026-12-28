@@ -1,0 +1,14 @@
+name: Something is wrong
+description: A wrong result, a wrong entry or an error
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What did you see, and what did you expect?", description: "Paste the line isofficial printed. Do not paste keys or your settings file." }
+    validations: { required: true }
+  - type: input
+    id: evidence
+    attributes: { label: "Link to the maker's own page", description: "If an entry in the list is wrong" }
+  - type: input
+    id: system
+    attributes: { label: Computer and Node.js version, placeholder: "Windows 11, Node.js 22" }

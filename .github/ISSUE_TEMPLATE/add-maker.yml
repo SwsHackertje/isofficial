@@ -1,0 +1,26 @@
+name: Suggest a maker
+description: A well-known skill or MCP server that is missing from the list
+title: "Add: "
+labels: [list]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name of the skill or MCP server, placeholder: playwright }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes: { label: Type, options: [skill, MCP server] }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Official source, description: "GitHub repository, package or web address", placeholder: "npm:@playwright/mcp" }
+    validations: { required: true }
+  - type: input
+    id: evidence
+    attributes: { label: Evidence, description: "A page the maker controls that names this exact source", placeholder: "https://playwright.dev/docs/getting-started-mcp" }
+    validations: { required: true }
+  - type: checkboxes
+    id: maker
+    attributes:
+      label: You and the maker
+      options: [{ label: I work for the maker }]

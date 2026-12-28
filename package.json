@@ -1,0 +1,41 @@
+{
+  "name": "isofficial",
+  "version": "0.1.0",
+  "description": "See whether your agent skills and MCP servers come from the maker you think they do.",
+  "type": "module",
+  "bin": {
+    "isofficial": "bin/isofficial.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./list.json": "./data/list.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check-evidence": "node scripts/check-evidence.js"
+  },
+  "keywords": [
+    "mcp",
+    "agent-skills",
+    "claude",
+    "codex",
+    "cursor",
+    "supply-chain",
+    "typosquatting"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SwsHackertje/isofficial.git"
+  },
+  "homepage": "https://github.com/SwsHackertje/isofficial#readme",
+  "bugs": "https://github.com/SwsHackertje/isofficial/issues"
+}

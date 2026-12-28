@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "name": "algorithmic-art",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "canvas-design",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "frontend-design",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        },
+        {
+          "id": "github:anthropics/claude-plugins-official",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mcp-builder",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "web-artifacts-builder",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "webapp-testing",
+      "type": "skill",
+      "publisher": "Anthropic",
+      "sources": [
+        {
+          "id": "github:anthropics/skills",
+          "evidence": "https://code.claude.com/docs/en/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "agent-browser",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/agent-browser",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "find-skills",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/agent-skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/agent-skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "vercel-react-native-skills",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/agent-skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "web-design-guidelines",
+      "type": "skill",
+      "publisher": "Vercel",
+      "sources": [
+        {
+          "id": "github:vercel-labs/agent-skills",
+          "evidence": "https://vercel.com/docs/agent-resources/skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "remotion-best-practices",
+      "type": "skill",
+      "publisher": "Remotion",
+      "sources": [
+        {
+          "id": "github:remotion-dev/skills",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:remotion-dev/remotion",
+          "evidence": "https://www.remotion.dev/docs/ai/skills"
+        },
+        {
+          "id": "github:vercel-labs/json-render",
+          "evidence": "https://vercel.com/docs/agent-resources/skills",
+          "publisher": "Vercel"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "supabase",
+      "type": "skill",
+      "publisher": "Supabase",
+      "sources": [
+        {
+          "id": "github:supabase/agent-skills",
+          "evidence": "https://supabase.com/docs/guides/getting-started/ai-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "type": "skill",
+      "publisher": "Supabase",
+      "sources": [
+        {
+          "id": "github:supabase/agent-skills",
+          "evidence": "https://supabase.com/docs/guides/getting-started/ai-skills"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "server-filesystem",
+      "type": "mcp",
+      "aliases": [
+        "mcp-server-filesystem"
+      ],
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "npm:@modelcontextprotocol/server-filesystem",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "server-memory",
+      "type": "mcp",
+      "aliases": [
+        "mcp-server-memory"
+      ],
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "npm:@modelcontextprotocol/server-memory",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "server-sequential-thinking",
+      "type": "mcp",
+      "aliases": [
+        "mcp-server-sequential-thinking"
+      ],
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "npm:@modelcontextprotocol/server-sequential-thinking",
+          "evidence": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mcp-server-fetch",
+      "type": "mcp",
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "pypi:mcp-server-fetch",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "mcp-server-git",
+      "type": "mcp",
+      "publisher": "Model Context Protocol",
+      "sources": [
+        {
+          "id": "pypi:mcp-server-git",
+          "evidence": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "chrome-devtools",
+      "type": "mcp",
+      "aliases": [
+        "chrome-devtools-mcp"
+      ],
+      "publisher": "Google Chrome",
+      "sources": [
+        {
+          "id": "npm:chrome-devtools-mcp",
+          "evidence": "https://developer.chrome.com/blog/chrome-devtools-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "context7",
+      "type": "mcp",
+      "aliases": [
+        "context7-mcp"
+      ],
+      "publisher": "Upstash",
+      "sources": [
+        {
+          "id": "host:mcp.context7.com",
+          "evidence": "https://context7.com/docs/installation"
+        },
+        {
+          "id": "npm:@upstash/context7-mcp",
+          "evidence": "https://github.com/upstash/context7"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "notion",
+      "type": "mcp",
+      "aliases": [
+        "notion-mcp",
+        "notion-mcp-server"
+      ],
+      "publisher": "Notion",
+      "sources": [
+        {
+          "id": "host:mcp.notion.com",
+          "evidence": "https://developers.notion.com/docs/get-started-with-mcp"
+        },
+        {
+          "id": "npm:@notionhq/notion-mcp-server",
+          "evidence": "https://github.com/makenotion/notion-mcp-server"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "playwright",
+      "type": "mcp",
+      "aliases": [
+        "playwright-mcp"
+      ],
+      "publisher": "Microsoft",
+      "sources": [
+        {
+          "id": "npm:@playwright/mcp",
+          "evidence": "https://playwright.dev/docs/getting-started-mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "name": "supabase",
+      "type": "mcp",
+      "aliases": [
+        "supabase-mcp",
+        "mcp-server-supabase"
+      ],
+      "publisher": "Supabase",
+      "sources": [
+        {
+          "id": "host:mcp.supabase.com",
+          "evidence": "https://supabase.com/docs/guides/getting-started/mcp"
+        },
+        {
+          "id": "npm:@supabase/mcp-server-supabase",
+          "evidence": "https://github.com/supabase/mcp"
+        }
+      ],
+      "checkedOn": "2026-12-28"
+    }
+  ]
+}
