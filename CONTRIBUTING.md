@@ -4,7 +4,7 @@ A wrong line can send someone to a fake, so every line needs proof from the make
 
 1. Add an entry to `data/list.json`.
 2. Give every source its own `evidence`: an https page **the maker controls** that names that exact source. Their own website is best. Their GitHub repository also counts if their website links to it. A directory such as skills.sh, a blog post or an AI answer does not count.
-3. Run `npm test` and `npm run check-evidence`.
+3. Run `npm test` and `npm run check-evidence -- --show`. The second one prints the text around each source it found.
 4. Open a pull request with one maker per request. Say if you work for the maker.
 
 A person opens every evidence link before merging. The automatic check only shows that the page mentions the source, not who owns the page.

@@ -84,7 +84,7 @@ A check is read-only. It changes nothing, runs nothing it finds and uses no netw
 - It trusts the installer's record. It does not notice files that were changed afterwards, and malware already on a computer could change that record.
 - Skills copied by hand have no recorded source, so they are always `UNKNOWN`.
 - It does not see skills inside plugins, servers in Codex's TOML settings, connectors you added on a website, or a package registry set in `.npmrc`.
-- The list is young: 25 names so far.
+- The list is young: 112 names so far.
 
 ## Use the list in your own tool
 

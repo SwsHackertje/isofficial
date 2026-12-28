@@ -1,6 +1,6 @@
 {
   "name": "isofficial",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "See whether your agent skills and MCP servers come from the maker you think they do.",
   "type": "module",
   "bin": {

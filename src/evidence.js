@@ -1,5 +1,5 @@
 // Does the evidence page really mention the source it is evidence for?
-export async function checkEvidence(list, get = fetch) {
+export async function checkEvidence(list, get = fetch, show = () => {}) {
   const pages = new Map();
   const load = (url) => {
     if (!pages.has(url)) pages.set(url, (async () => {
@@ -18,7 +18,9 @@ export async function checkEvidence(list, get = fetch) {
         const text = await load(evidence);
         const escaped = wanted.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         // "owner/repo" must not be satisfied by "owner/repo-other".
-        if (!new RegExp(`(^|[^a-z0-9._-])${escaped}(?![a-z0-9_-]|\\.(?!git\\b)[a-z0-9])`).test(text)) problems.push(`${e.name}: ${evidence} does not mention ${wanted}`);
+        const found = new RegExp(`(^|[^a-z0-9._-])${escaped}(?![a-z0-9_-]|\\.(?!git\\b)[a-z0-9])`).exec(text);
+        if (!found) problems.push(`${e.name}: ${evidence} does not mention ${wanted}`);
+        else show(`${e.type} ${e.name} | ${id} | ${evidence} | ${text.slice(Math.max(0, found.index - 160), found.index + wanted.length + 60).replace(/<[^>]*>?|\s+/g, ' ').replace(/\p{Cc}/gu, '')}`);
       } catch (err) { problems.push(`${e.name}: ${evidence} ${err.message}`); }
     }
   }
