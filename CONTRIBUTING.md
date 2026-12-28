@@ -13,6 +13,7 @@ A person opens every evidence link before merging. The automatic check only show
 
 - Names that point to one maker, such as `vercel-react-best-practices`.
 - Not general names such as `commit` or `pdf`. Several makers use those honestly, so they would only cause false alarms.
+- A maker with many skills: add the names that contain the product, such as `twilio-verify`. The rest is recognised through the GitHub organization.
 - If two makers both publish a name, list both sources, and give the second one its own `publisher`.
 
 ## Sources

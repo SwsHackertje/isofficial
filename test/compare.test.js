@@ -21,8 +21,13 @@ test('known name, different maker', () => {
   assert.equal(c('mcp', 'n', 'npm:@evil/notion-mcp-server').status, 'CHECK');
   assert.equal(c('skill', 'x', 'github:evil/kit', ['x', 'mcp-builder']).status, 'CHECK');
 });
-test('the official repository under another skill name is not claimed as listed', () => {
-  assert.equal(c('skill', 'other', 'github:anthropics/skills').status, 'UNKNOWN');
+test('other skills and repositories of a listed maker are recognised', () => {
+  assert.deepEqual([c('skill', 'other', 'github:anthropics/skills')].map((r) => [r.status, r.publisher]), [['OK', 'Anthropic']]);
+  assert.equal(c('skill', 'mcp-builder', 'github:anthropics/another-repo').status, 'OK');
+});
+test('an owner that only looks like a maker is not', () => {
+  for (const s of ['github:anthropics-kit/skills', 'github:evil/anthropics', 'host:anthropics', 'npm:anthropics']) assert.notEqual(c('skill', 'mcp-builder', s).status, 'OK', s);
+  assert.equal(c('mcp', 'x', 'npm:@notionhq-kit/notion-mcp-server').status, 'CHECK');
 });
 test('no recorded source is never OK', () => {
   const r = c('skill', 'mcp-builder', null);

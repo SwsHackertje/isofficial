@@ -11,8 +11,12 @@ export async function checkEvidence(list, get = fetch, show = () => {}) {
     return pages.get(url);
   };
   const problems = [];
+  const done = new Set();
   for (const e of list.entries) {
     for (const { id, evidence } of e.sources) {
+      // Many skills share one repository and one page: check and report that pair once.
+      if (done.has(`${id} ${evidence}`)) continue;
+      done.add(`${id} ${evidence}`);
       const wanted = id.slice(id.indexOf(':') + 1);
       try {
         const text = await load(evidence);

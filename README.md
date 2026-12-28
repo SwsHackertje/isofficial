@@ -1,4 +1,9 @@
-<h1 align="center">isofficial</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SwsHackertje/isofficial/main/docs/logo-dark.svg">
+    <img alt="isofficial" src="https://raw.githubusercontent.com/SwsHackertje/isofficial/main/docs/logo-light.svg" height="84">
+  </picture>
+</h1>
 
 <p align="center"><b>Do your agent skills and MCP servers come from the maker you think they do?</b></p>
 
@@ -45,7 +50,7 @@ OK means it comes from its maker. It does not mean the code is safe.
 
 | Result | Meaning | What to do |
 | --- | --- | --- |
-| `OK` | It comes from its maker. | Nothing. |
+| `OK` | It comes from a maker in the list. The maker is shown, so check that it is the one you expect. | Nothing. |
 | `CHECK` | A known name from someone else. | Look at the source. It can be an honest copy. |
 | `UNKNOWN` | Not in the list, or no source was recorded. | Look it up yourself, or [suggest it](https://github.com/SwsHackertje/isofficial/issues/new/choose). |
 
@@ -73,6 +78,7 @@ flowchart LR
 
 - **Skills:** the [`skills`](https://www.npmjs.com/package/skills) installer records where each skill came from. isofficial reads that record for skills in `.agents`, `.claude`, `.codex` and `.cursor`.
 - **MCP servers:** isofficial reads the package name or web address from the settings of Claude Desktop, Claude Code and Cursor.
+- **Makers:** a GitHub organization belongs to one maker. If `expo/skills` is in the list, other repositories of `expo` are recognised as Expo too.
 - **Tricks:** npm aliases, addresses such as `https://mcp.notion.com@evil.example` and packages from another registry are never reported as `OK`.
 
 ## Privacy
@@ -85,7 +91,7 @@ A check is read-only. It changes nothing, runs nothing it finds and uses no netw
 - It trusts the installer's record. It does not notice files that were changed afterwards, and malware already on a computer could change that record.
 - Skills copied by hand have no recorded source, so they are always `UNKNOWN`.
 - It does not see skills inside plugins, servers in Codex's TOML settings, connectors you added on a website, or a package registry set in `.npmrc`.
-- The list is young: 112 names so far.
+- The list is young: 928 skills and 42 MCP servers from 55 makers so far.
 
 ## Use the list in your own tool
 
