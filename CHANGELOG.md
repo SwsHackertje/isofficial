@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-28)
+
+- Now on npm: `npx isofficial@latest`.
+
 ## 0.2.0 (2026-12-28)
 
 - The list grows from 25 to 112 skills and MCP servers.
