@@ -3,8 +3,9 @@
 <p align="center"><b>Do your agent skills and MCP servers come from the maker you think they do?</b></p>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/isofficial"><img alt="npm version" src="https://img.shields.io/npm/v/isofficial.svg"></a>
   <a href="https://github.com/SwsHackertje/isofficial/actions/workflows/check.yml"><img alt="Check" src="https://github.com/SwsHackertje/isofficial/actions/workflows/check.yml/badge.svg"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
+  <a href="https://github.com/SwsHackertje/isofficial/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Node.js 20 or newer" src="https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg">
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-brightgreen.svg">
 </p>
@@ -21,15 +22,15 @@ Anyone can publish a skill or MCP server under a well-known name. In December 20
 
 isofficial is two things:
 
-- **[An open list](data/list.json)** of who really publishes well-known skills and MCP servers, with evidence for every source.
+- **[An open list](https://github.com/SwsHackertje/isofficial/blob/main/data/list.json)** of who really publishes well-known skills and MCP servers, with evidence for every source.
 - **A small command** that compares your computer with that list.
 
 ## Quick start
 
-You need [Node.js](https://nodejs.org) 20 or newer and Git.
+You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```sh
-npx github:SwsHackertje/isofficial
+npx isofficial@latest
 ```
 
 ```
@@ -88,7 +89,11 @@ A check is read-only. It changes nothing, runs nothing it finds and uses no netw
 
 ## Use the list in your own tool
 
-[`data/list.json`](data/list.json) is plain JSON under the MIT license. An entry looks like this:
+```js
+import list from 'isofficial/list.json' with { type: 'json' };
+```
+
+[`data/list.json`](https://github.com/SwsHackertje/isofficial/blob/main/data/list.json) is plain JSON under the MIT license. An entry looks like this:
 
 ```json
 {
@@ -110,7 +115,7 @@ A source is `github:owner/repo`, `npm:package`, `pypi:package` or `host:mcp.exam
 The list gets better with every maker that is added. It takes one entry and one link to the maker's own page.
 
 - **No code:** [suggest a maker or report a mistake](https://github.com/SwsHackertje/isofficial/issues/new/choose).
-- **With a pull request:** read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+- **With a pull request:** read [CONTRIBUTING.md](https://github.com/SwsHackertje/isofficial/blob/main/CONTRIBUTING.md) first.
 
 To work on the program:
 
@@ -120,10 +125,10 @@ cd isofficial
 npm test
 ```
 
-Found a security problem? See [SECURITY.md](SECURITY.md).
+Found a security problem? See [SECURITY.md](https://github.com/SwsHackertje/isofficial/blob/main/SECURITY.md).
 
 ## About
 
 isofficial is an independent community project. It is not affiliated with the makers in the list, and being listed is not an endorsement. Maintained by [@SwsHackertje](https://github.com/SwsHackertje) and built with help from Claude.
 
-[MIT license](LICENSE)
+[MIT license](https://github.com/SwsHackertje/isofficial/blob/main/LICENSE)
